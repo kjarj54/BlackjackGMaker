@@ -1,0 +1,61 @@
+Una introducción del juego.
+
+Controles básicos.
+
+Explicación de apuestas y fichas.
+
+Condiciones de victoria/derrota.
+
+El motor utilizado (GameMaker Studio).
+
+Aquí te dejo un ejemplo de contenido para ese archivo:
+
+📄 Instrucciones del Juego - Blackjack
+🎮 Controles
+
+H → Pedir carta (Hit).
+
+S → Plantarse (Stand).
+
+R → Nueva ronda (cuando una partida ha terminado).
+
+Ctrl + R → Reiniciar el juego desde cero.
+
+C → Limpiar la apuesta actual.
+
+Espacio → Comenzar la partida (mínima apuesta $5).
+
+Clic izquierdo → Seleccionar fichas y colocarlas en el área de apuesta.
+
+💰 Sistema de fichas
+
+El jugador puede apostar con fichas
+
+Haz clic en la ficha deseada y luego en el área de apuesta para colocarla.
+
+🃏 Reglas básicas del Blackjack
+
+El objetivo es tener una mano con un valor lo más cercano posible a 21 sin pasarse.
+
+Las cartas de 2 al 10 valen su número.
+
+Las figuras (J, Q, K) valen 10.
+
+El As puede valer 1 o 11, dependiendo de lo que más convenga al jugador.
+
+Si el jugador alcanza 21 con 2 cartas (As + figura/10) → Blackjack.
+
+✅ Ganar o perder
+
+Si el valor de tu mano es mayor al del dealer sin pasarte de 21, ganas.
+
+Si el dealer se pasa de 21, ganas automáticamente.
+
+Si el valor es el mismo → Empate (recuperas tu apuesta).
+
+Si tu mano es menor a la del dealer → pierdes la apuesta.
+
+⚙️ Motor utilizado
+
+Este proyecto fue desarrollado en:
+GameMaker Studio 
